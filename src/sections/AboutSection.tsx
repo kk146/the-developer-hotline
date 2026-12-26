@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Compass, Sparkles, Target, User } from 'lucide-react';
-import { ABOUT_DATA } from '@/data/about';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { Badge } from '@/components/ui/Badge';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
 export function AboutSection() {
+  const { content } = usePortfolioContent();
+  const ABOUT_DATA = content.about;
   return (
     <div className="space-y-8">
       {ABOUT_DATA.isPlaceholderNotice && (

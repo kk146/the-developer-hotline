@@ -1,10 +1,12 @@
 import { Briefcase, Calendar, CheckCircle2, MapPin } from 'lucide-react';
-import { EXPERIENCE_ENTRIES } from '@/data/experience';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { Badge } from '@/components/ui/Badge';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
 export function ExperienceSection() {
+  const { content } = usePortfolioContent();
+  const EXPERIENCE_ENTRIES = content.experience;
   return (
     <div className="space-y-8">
       <PlaceholderNotice

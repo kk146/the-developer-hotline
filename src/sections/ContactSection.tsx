@@ -8,12 +8,14 @@ import {
   Mail,
   Send,
 } from 'lucide-react';
-import { CONTACT_DATA } from '@/data/contact';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { Button } from '@/components/ui/Button';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
 export function ContactSection() {
+  const { content } = usePortfolioContent();
+  const CONTACT_DATA = content.contact;
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [senderName, setSenderName] = useState('');
   const [subject, setSubject] = useState('');

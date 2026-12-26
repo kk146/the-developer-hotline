@@ -9,7 +9,7 @@ import {
   Wrench,
   type LucideIcon,
 } from 'lucide-react';
-import { SKILL_CATEGORIES } from '@/data/skills';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
@@ -25,6 +25,8 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
 };
 
 export function SkillsSection() {
+  const { content } = usePortfolioContent();
+  const SKILL_CATEGORIES = content.skills;
   return (
     <div className="space-y-8">
       <PlaceholderNotice

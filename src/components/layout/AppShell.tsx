@@ -54,7 +54,7 @@ export function AppShell({ children }: AppShellProps) {
                   {entry.shortLabel}
                 </Link>
               ))}
-              {import.meta.env.DEV && (
+              {(import.meta.env.DEV || import.meta.env.VITE_DASHBOARD_APP === 'true') && (
                 <Link
                   to="/dashboard"
                   className="font-medium text-burgundy transition-colors hover:text-rose-accent"

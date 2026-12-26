@@ -1,10 +1,12 @@
 import { BookOpen, Calendar, GraduationCap, MapPin } from 'lucide-react';
-import { EDUCATION_ENTRIES } from '@/data/education';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { Badge } from '@/components/ui/Badge';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
 export function EducationSection() {
+  const { content } = usePortfolioContent();
+  const EDUCATION_ENTRIES = content.education;
   return (
     <div className="space-y-8">
       <PlaceholderNotice

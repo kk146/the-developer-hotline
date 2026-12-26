@@ -91,12 +91,12 @@ export function SwitchboardNav() {
             </Link>
           )}
 
-          {import.meta.env.DEV && (
+          {(import.meta.env.DEV || import.meta.env.VITE_DASHBOARD_APP === 'true') && (
             <Link
               to="/dashboard"
               onClick={playClick}
               className="inline-flex items-center gap-1.5 rounded-full border border-gold/65 bg-cream px-3 py-1.5 text-xs font-medium text-burgundy-deep transition-colors hover:bg-blush-soft"
-              title="Private Local Studio Dashboard (Kokila & Antigravity only)"
+              title="Private Studio Dashboard (Kokila & Antigravity only)"
             >
               <SlidersHorizontal className="h-3.5 w-3.5 text-burgundy" aria-hidden="true" />
               <span className="hidden sm:inline">Private Studio</span>

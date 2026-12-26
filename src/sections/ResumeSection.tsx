@@ -1,10 +1,12 @@
 import { Download, ExternalLink, FileText } from 'lucide-react';
-import { RESUME_DATA } from '@/data/resume';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { Badge } from '@/components/ui/Badge';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
 export function ResumeSection() {
+  const { content } = usePortfolioContent();
+  const RESUME_DATA = content.resume;
   return (
     <div className="space-y-8">
       {RESUME_DATA.isPlaceholder && (

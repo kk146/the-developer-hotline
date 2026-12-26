@@ -183,14 +183,14 @@ export function DashboardPage() {
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <Badge variant="gold" className="font-mono text-[10px] uppercase tracking-[0.2em]">
-              Private Studio · Local Only (Kokila &amp; Antigravity)
+              Private Studio · Kokila &amp; Antigravity Only
             </Badge>
             <h1 className="mt-2 font-display text-3xl font-bold text-burgundy-deep sm:text-4xl">
-              Kokila&apos;s Private Portfolio Studio
+              Hotline Dashboard
             </h1>
             <p className="mt-1 max-w-2xl text-sm text-ink-muted">
-              This dashboard only exists locally on your computer and is completely excluded from the public
-              LinkedIn deployment. No public visitor can ever see or access it.
+              Private content studio for Kokila Mishra &amp; Antigravity. Protected separately from the public
+              LinkedIn portfolio so no public visitor can see or access it.
             </p>
           </div>
 

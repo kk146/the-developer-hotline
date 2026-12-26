@@ -39,7 +39,10 @@ const GitHubPage = lazy(() =>
 const ContactPage = lazy(() =>
   import('@/pages/ContactPage').then((m) => ({ default: m.ContactPage })),
 );
-const DashboardPage = import.meta.env.DEV
+const IS_DASHBOARD_APP = import.meta.env.VITE_DASHBOARD_APP === 'true';
+const ENABLE_DASHBOARD = import.meta.env.DEV || IS_DASHBOARD_APP;
+
+const DashboardPage = ENABLE_DASHBOARD
   ? lazy(() =>
       import('@/pages/DashboardPage').then((m) => ({ default: m.DashboardPage })),
     )
@@ -80,7 +83,10 @@ export default function App() {
       <Suspense fallback={<RouteFallback />}>
         <AnimatePresence mode="wait">
           <Routes location={location} key={location.pathname}>
-            <Route path="/" element={<HomePage />} />
+            <Route
+              path="/"
+              element={IS_DASHBOARD_APP && DashboardPage ? <DashboardPage /> : <HomePage />}
+            />
             <Route path="/about" element={<RoomRoute roomId="about"><AboutPage /></RoomRoute>} />
             <Route path="/skills" element={<RoomRoute roomId="skills"><SkillsPage /></RoomRoute>} />
             <Route path="/projects" element={<RoomRoute roomId="projects"><ProjectsPage /></RoomRoute>} />
@@ -91,7 +97,7 @@ export default function App() {
             <Route path="/resume" element={<RoomRoute roomId="resume"><ResumePage /></RoomRoute>} />
             <Route path="/github" element={<RoomRoute roomId="github"><GitHubPage /></RoomRoute>} />
             <Route path="/contact" element={<RoomRoute roomId="contact"><ContactPage /></RoomRoute>} />
-            {import.meta.env.DEV && DashboardPage && (
+            {ENABLE_DASHBOARD && DashboardPage && (
               <Route path="/dashboard" element={<DashboardPage />} />
             )}
             <Route path="*" element={<NotFoundPage />} />

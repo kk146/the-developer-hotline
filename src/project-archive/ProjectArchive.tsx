@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { Archive, FilePlus2, FolderSearch } from 'lucide-react';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { getAllProjects } from '@/utils/projectService';
 import { useProjectFilters } from '@/hooks/useProjectFilters';
 import { EditorialCard } from '@/components/ui/EditorialCard';
@@ -10,7 +11,8 @@ import { ProjectFilters } from './ProjectFilters';
 import { ProjectCard } from './ProjectCard';
 
 export function ProjectArchive() {
-  const allProjects = useMemo(() => getAllProjects(), []);
+  const { content } = usePortfolioContent();
+  const allProjects = useMemo(() => getAllProjects(content.projects), [content.projects]);
   const {
     filters,
     categories,

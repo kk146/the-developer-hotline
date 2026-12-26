@@ -1,10 +1,12 @@
 import { Code2, ExternalLink, FolderGit2, GitBranch } from 'lucide-react';
-import { GITHUB_DATA } from '@/data/github';
+import { usePortfolioContent } from '@/context/PortfolioContentProvider';
 import { EditorialCard } from '@/components/ui/EditorialCard';
 import { Badge } from '@/components/ui/Badge';
 import { PlaceholderNotice } from '@/components/ui/PlaceholderNotice';
 
 export function GitHubSection() {
+  const { content } = usePortfolioContent();
+  const GITHUB_DATA = content.github;
   return (
     <div className="space-y-8">
       {GITHUB_DATA.isPlaceholder && (
