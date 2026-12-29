@@ -248,6 +248,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'ai-creator-os',
     slug: 'ai-creator-os',
+    githubUrl: 'https://github.com/kk146/ai-creator-os',
     projectNumber: 'CASE #002',
     title: 'AI Creator OS',
     subtitle: 'Operating System SaaS for Tech UGC Creators, AI Reviewers & Affiliates',
@@ -450,6 +451,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'dsa-visualizer',
     slug: 'dsa-visualizer',
+    githubUrl: 'https://github.com/kk146/dsa-visualizer',
     projectNumber: 'CASE #003',
     title: 'DSA Visualizer',
     subtitle: 'Interactive Computer Science Data Structures & Algorithms Explorer',
@@ -613,6 +615,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'authguard-rbac-api',
     slug: 'authguard-rbac-api',
+    githubUrl: 'https://github.com/kk146/authguard-rbac-api',
     projectNumber: 'CASE #004',
     title: 'AuthGuard: RBAC & Session API',
     subtitle: 'Backend Authentication, Role-Based Access Control & Audit Logging Service',
@@ -691,6 +694,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'hookrelay-webhook-engine',
     slug: 'hookrelay-webhook-engine',
+    githubUrl: 'https://github.com/kk146/hookrelay-webhook-engine',
     projectNumber: 'CASE #005',
     title: 'HookRelay: Webhook Delivery Engine',
     subtitle: 'Resilient Event Ingestion, HMAC Signing, Retries & Dead-Letter Queue',
@@ -779,6 +783,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'cloudpulse-deployment-monitor',
     slug: 'cloudpulse-deployment-monitor',
+    githubUrl: 'https://github.com/kk146/cloudpulse-health-monitor',
     projectNumber: 'CASE #006',
     title: 'CloudPulse: Deployment & Health Monitor',
     subtitle: 'Cloud Readiness, Uptime Probes, Env Drift Checks & Alert Thresholds',
@@ -853,6 +858,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'flowdeck-serverless-pipeline',
     slug: 'flowdeck-serverless-pipeline',
+    githubUrl: 'https://github.com/kk146/flowdeck-serverless-pipeline',
     projectNumber: 'CASE #007',
     title: 'FlowDeck: Serverless Task Pipeline',
     subtitle: 'Event-Driven Cloud Jobs, Object Storage Uploads & Observability Logs',
@@ -926,6 +932,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'designvault-ui-kit',
     slug: 'designvault-ui-kit',
+    githubUrl: 'https://github.com/kk146/designvault-ui-kit',
     projectNumber: 'CASE #008',
     title: 'DesignVault: Accessible UI Component Kit',
     subtitle: 'Reusable React + TypeScript Primitives, Design Tokens & A11y Testing',
@@ -985,6 +992,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'the-developer-hotline-3d',
     slug: 'the-developer-hotline-3d',
+    githubUrl: 'https://github.com/kk146/the-developer-hotline',
     projectNumber: 'CASE #009',
     title: 'The Developer Hotline (3D Portfolio)',
     subtitle: 'Interactive 3D Virtual World Built with React, TypeScript, Three.js & R3F',
