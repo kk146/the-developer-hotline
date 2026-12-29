@@ -933,6 +933,7 @@ export const PROJECTS: Project[] = [
     id: 'designvault-ui-kit',
     slug: 'designvault-ui-kit',
     githubUrl: 'https://github.com/kk146/designvault-ui-kit',
+    liveDemoUrl: 'https://designvault-ui-kit.vercel.app',
     projectNumber: 'CASE #008',
     title: 'DesignVault: Accessible UI Component Kit',
     subtitle: 'Reusable React + TypeScript Primitives, Design Tokens & A11y Testing',
